@@ -4,13 +4,15 @@ import IconButton from '@/entities/header/IconButton'
 // import viteLogo from '/vite.svg'
 // import './App.css'
 import { Icon, ShoppingCart, User } from 'lucide-react'
+// import { Tab } from 
+
 
 export default function LayoutHeader() {
 //   const [itemCount, setitemCount] = useState(12)
 
   return (
     <>
-      <header className='text-xl flex items-center justify-between gap-3 px-2 w-[1460px] mt-5 rounded-full bg-white items-center h-17'>
+      <header className='text-xl flex items-center justify-between gap-3 px-2 w-[1460px] my-5 rounded-full bg-white items-center h-17'>
         <img src="src/assets/3d_creativik.svg" className='ml-9' alt="Logo" />
         <nav className="w-full flex gap-6 justify-center">
             <a href="#">Главная</a>
@@ -18,7 +20,7 @@ export default function LayoutHeader() {
             <a href="#">Контакты</a>
             <a href="#">Поддержка</a>
         </nav>
-        <div className="text-nowrap text-blue-800 text-lg items-center justify-center flex flex-col mr-11  leading-tight">
+        <div className="text-nowrap text-blue-800 text-lg items-center justify-center flex flex-col mr-12  leading-tight">
             <a href="mailto:info.ru" >info@3dkreativik.ru</a>
             <a href="tel:+1234567890">8 (495) 988-82-82</a>
         </div>
